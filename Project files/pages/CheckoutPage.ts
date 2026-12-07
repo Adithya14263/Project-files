@@ -69,6 +69,8 @@ export class CheckoutPage {
     // Click on continue button
     async clickOnContinue(){
         await this.btnContinue.click();
+        console.log()
+
     }
 
     // Form field methods
